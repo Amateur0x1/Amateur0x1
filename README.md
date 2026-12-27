@@ -1,55 +1,39 @@
-<div align="center">
+# 你好，我是 Amateur0x1 👋
 
-# Hi, I'm Amateur0x1 👋
+读过哲学，念完经济学硕士，后来自学写代码，现在是一名前端工程师。
 
-**哲学 → 经济学 → 软件工程**  
-Philosophy · Economics · Software Engineering
+我喜欢把想到的东西做出来：手机 App、给 AI 用的工具，还有一些只是好看的小玩意。
 
-用代码构建工具，也用跨学科的视角理解技术。
+*I studied philosophy and economics, then taught myself to code. I build apps, tools for AI agents, and small visual toys.*
 
-[精选项目](#精选项目) · [技术栈](#技术栈) · [研究与兴趣](#研究与兴趣)
+## 正在做
 
-</div>
+### [Ooomni](https://github.com/Amateur0x1/ooomni)
 
----
+一个人的自媒体工作室：AI 干活，你拍板。接你自己的 Agent（Claude Code、Codex 等），找参考、用素材、写稿、填好各平台的发布页。内容都在你自己的电脑上。
 
-### 关于我
+[![Ooomni 宣发片](https://raw.githubusercontent.com/Amateur0x1/ooomni/main/docs/promo.webp)](https://github.com/Amateur0x1/ooomni)
 
-我是一名前端工程师，也是一名经济学硕士。从哲学、经济学走向软件工程，我始终关心：不同学科的思考方式，能如何帮助我们理解问题、构建工具？
+### [煮理人](https://apps.apple.com/cn/app/id6760212956)
 
-- **工程实践**：使用 React、React Native 与 TypeScript 构建 Web 和移动端应用。
-- **经济学研究**：关注地方债与官员晋升锦标赛。
-- **哲学兴趣**：关注技术哲学与现象学，以及维特根斯坦、海德格尔与西蒙东。
+把刷到的做饭视频和图文变成能照着做的菜谱，还能和家人共用一个厨房。从设计、开发到上架，都是我一个人做的。
 
-### 精选项目
+## 也做过
 
-#### [Epiphany ↗](https://github.com/Amateur0x1/epiphany)
+| | |
+| :--- | :--- |
+| [agent-bus](https://github.com/Amateur0x1/agent-bus) | 用 ACP 协议把应用和本地的 Coding Agent 接起来，早期版本 |
+| [memories-studio](https://github.com/Amateur0x1/memories-studio) | 复古相册工作室，照片不上传，在浏览器里导出视频（[在线体验](https://memories-studio.pages.dev)） |
+| [line-boil-skill](https://github.com/Amateur0x1/line-boil-skill) | 一个 Agent Skill，让任何 SVG 像手绘动画一样抖起来 |
+| [epiphany](https://github.com/Amateur0x1/epiphany) | 跨学科开源期刊，写人文社科和计算机交叉的地方 |
 
-跨学科开源期刊，探索人文社科与计算机科学的交叉地带。把对不同学科的好奇，汇聚到同一个开放空间。
+## 写代码之外
 
-#### [Akademos ↗](https://github.com/Amateur0x1/Akademos)
+- **哲学**：技术哲学与现象学，常读维特根斯坦、海德格尔和西蒙东。
+- **经济学**：研究过地方债和官员晋升锦标赛。
 
-自学成果的整理与汇集，记录学习过程中积累的知识与探索。
+## 找到我
 
-[浏览全部仓库 →](https://github.com/Amateur0x1?tab=repositories)
+我在网上叫「白日梦想猪」：[小红书](https://www.xiaohongshu.com/user/profile/5e1ab6030000000001004c71) · [B 站](https://space.bilibili.com/345813710) · [X](https://x.com/amateur77014894)
 
-### 技术栈
-
-**Web & Mobile**  
-TypeScript · JavaScript · React · React Native
-
-**基础与工具**  
-HTML · CSS · Node.js · Git
-
-### 研究与兴趣
-
-- **技术哲学与现象学**：关注维特根斯坦、海德格尔与西蒙东。
-- **经济学 × 制度**：围绕地方债与官员晋升锦标赛，理解激励与制度。
-
----
-
-<div align="center">
-
-<sub>保持好奇，在学科之间寻找新的视角。</sub>
-
-</div>
+常用 TypeScript、React、React Native 和 Node.js。也在折腾类似的东西的话，欢迎来聊。
